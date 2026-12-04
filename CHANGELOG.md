@@ -1,3 +1,8 @@
+# 2.0.96 / 2026-12-04
+
+### :tada: Enhancements
+- Updated dependencies: @stripe/stripe-js, globals, prettier
+
 # 2.0.95 / 2026-11-27
 
 ### :tada: Enhancements
