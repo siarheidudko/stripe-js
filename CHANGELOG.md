@@ -1,3 +1,8 @@
+# 2.0.97 / 2026-12-11
+
+### :tada: Enhancements
+- Updated dependencies: eslint, stripe, typescript-eslint
+
 # 2.0.96 / 2026-12-04
 
 ### :tada: Enhancements
