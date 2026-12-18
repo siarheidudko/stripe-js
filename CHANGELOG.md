@@ -1,3 +1,8 @@
+# 2.0.98 / 2026-12-18
+
+### :tada: Enhancements
+- Updated dependencies: @stripe/stripe-js, prettier, stripe, tsx, typescript-eslint
+
 # 2.0.97 / 2026-12-11
 
 ### :tada: Enhancements
