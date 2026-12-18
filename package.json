@@ -96,13 +96,13 @@
     "jsdom": "^29.1.1",
     "jsdom-global": "^3.0.2",
     "nyc": "^18.0.0",
-    "prettier": "^3.10.2",
-    "stripe": "^23.3.0",
-    "tsx": "^4.23.15",
+    "prettier": "^3.10.3",
+    "stripe": "^23.4.0",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.75.0"
+    "typescript-eslint": "^8.76.0"
   },
   "dependencies": {
-    "@stripe/stripe-js": "^10.5.0"
+    "@stripe/stripe-js": "^10.5.1"
   }
 }
