@@ -1,3 +1,8 @@
+# 2.0.99 / 2026-12-25
+
+### :tada: Enhancements
+- Updated dependencies: globals, typescript-eslint
+
 # 2.0.98 / 2026-12-18
 
 ### :tada: Enhancements
