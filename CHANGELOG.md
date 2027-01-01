@@ -1,3 +1,8 @@
+# 2.0.101 / 2027-01-01
+
+### :tada: Enhancements
+- Updated dependencies: tsx, typescript-eslint
+
 # 2.0.100 / 2026-12-26
 
 ### :tada: Enhancements
